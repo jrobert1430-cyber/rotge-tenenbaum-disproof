@@ -15,14 +15,15 @@ two **distinct** sorted integer boxes achieve the exact same global minimum half
 - **Box 2:** $(4{,}854{,}711,\; 6{,}147{,}961,\; 7{,}333{,}411)$
 
 ## Impact ("So What?")
-- **Settles an open 2026 conjecture negatively:** Rules out any universal uniqueness theorem for minimum-surface integral boxes $(P_{n,k})$ for $k \ge 3$ and shows why numerical verification up to $10^8$ missed the first failure (the refinement-matrix geometry requires enough prime separation to avoid recombination divisors).
+- **Sharp smaller counterexample to an open 2026 conjecture:** Rules out any universal uniqueness theorem for minimum-surface integral boxes $(P_{n,k})$ for $k \ge 3$ and explains why Rotgé & Tenenbaum's numerical check up to $10^8$ missed the first failure (the refinement-matrix geometry requires enough prime separation to avoid recombination divisors).
+- **Relation to prior `formal-conjectures` PR `#8687`:** An independent 9-prime squarefree Lean 4 counterexample of volume $n \approx 3.52 \times 10^{29}$ (30 digits, $3^9 = 19{,}683$ ordered splits) was previously submitted in [`google-deepmind/formal-conjectures#8687`](https://github.com/google-deepmind/formal-conjectures/pull/8687) (`2026-11-29`). The counterexample archived here ($n \approx 2.19 \times 10^{20}$, 21 digits, only 384 divisors) is **$1.607 \times 10^9$ times smaller** (9 orders of magnitude tighter) and verified in a single standalone, zero-Mathlib Lean 4.36.0 file.
 - **Constructive method:** The $3 \times 3$ refinement-matrix + hyperbola $X \cdot Y = A_c B_c$ + divisibility-cancellation method generalizes directly to produce further counterexamples and test higher dimensions $k \ge 4$.
-- **Boundary:** Does not determine the *smallest* counterexample volume $n_{\min}$ (only certifies $n_{\min} \le 2.19 \times 10^{20}$).
+- **Boundary:** Does not determine the *smallest* counterexample volume $n_{\min}$ (certifies $10^8 < n_{\min}(3) \le 2.19 \times 10^{20}$).
 
 ## Exact Specification & Verification (Register B)
 
 - **Lean 4.36.0 proof:** [`RotgeTenenbaumDisproof.lean`](RotgeTenenbaumDisproof.lean) (standalone `Init`/`Std`, zero Mathlib required, zero `sorry`, zero `native_decide`, axioms strictly `[propext, Classical.choice, Quot.sound]`).
-- **Independent Python verifier:** [`verify.py`](verify.py) (arbitrary-precision check over all 384 divisors of $n$).
+- **Independent Python verifier:** [`verify.py`](verify.py) (zero-dependency stdlib Python arbitrary-precision check over all 384 divisors of $n$).
 
 ### Reproduce Verification
 ```bash
