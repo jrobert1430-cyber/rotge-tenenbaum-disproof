@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Disproof of Rotge & Tenenbaum's Integral Box Uniqueness Conjecture (arXiv:2602.02349)"
+message: "If you cite this Lean 4.36.0 kernel-verified counterexample, please use the metadata below."
+type: software
+authors:
+  - family-names: Roberts
+    given-names: Josh
+    alias: jdrober5
+doi: 10.5281/zenodo.25026283
+url: "https://github.com/jrobert1430-cyber/rotge-tenenbaum-disproof"
+repository-code: "https://github.com/jrobert1430-cyber/rotge-tenenbaum-disproof"
+license: MIT
+date-released: "2026-12-09"

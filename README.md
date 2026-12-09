@@ -1,6 +1,10 @@
 # Disproof of Rotgé & Tenenbaum's Integral Box Uniqueness Conjecture (arXiv:2602.02349)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026283.svg)](https://doi.org/10.5281/zenodo.25026283)
+
 A standalone, zero-dependency **Lean 4.36.0 kernel-verified disproof** of the open uniqueness conjecture of J. Rotgé and G. Tenenbaum (*On integral boxes of minimal surface*, [arXiv:2602.02349](https://arxiv.org/abs/2602.02349), 2026), formalized as `Arxiv.«2602.02349».minimum_surface_box_unique` in `google-deepmind/formal-conjectures`.
+
+- **Zenodo Concept DOI:** [`10.5281/zenodo.25026283`](https://doi.org/10.5281/zenodo.25026283) (Public v2: [`10.5281/zenodo.25026287`](https://zenodo.org/records/25026287))
 
 ## Plain-English Summary (Register A)
 
